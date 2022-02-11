@@ -12,13 +12,17 @@ After fill the path, it is necessary to press the button "Launch" to run the app
 
 ## Architecture
 
+The architecture is divided in the projects levels named Console, Logic, WPF and Test. The last one was created to the test creation step, in order to attend better the coverage of the legacy codebase and to follow the TDD principles to the new features development.
+
 ### DuplicateFinder.Console
+
+
 
 ### DuplicateFinder.Logic
 
 ### DuplicateFinderWPF
 
-### DuplicateFinder.Tests
+### #NEW DuplicateFinder.Test
 
 ## New features
 
