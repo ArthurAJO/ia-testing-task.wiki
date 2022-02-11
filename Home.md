@@ -4,17 +4,25 @@ DuplicateFinder is a Windows Presentation Foundation software capable to verify 
 
 ## Functionalities 
 
-
+The software consists of an interface with a field to provide the path of the directory to be analyzed and assert about the contained files. 
+After fill the path, it is necessary to press the button "Launch" to run the application and receive information about the files' analysis, which are:
+* Verify if there are files duplicated by name;
+* 
+* 
 
 ## Architecture
 
-### Duplicate finder
+### DuplicateFinder.Console
 
-###
+### DuplicateFinder.Logic
 
+### DuplicateFinderWPF
 
-## 
+### DuplicateFinder.Tests
+
+## Test Assertiveness
+
+### Test Roadmap
 
 1)	Analyze the software to be extended. Based on your findings provide some documentation with relevant details about its current tech stack, functionalities, architecture, and other aspects important to a correct TDD approach.
 
-Duplicate finder
