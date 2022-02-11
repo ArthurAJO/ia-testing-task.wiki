@@ -3,7 +3,8 @@
 ## DuplicateFinder.Logic
 
 ### CollectEqualNameAndSize
-1. Action: 
+1. TestCase
+* Action: 
 * Expected result:
 
 DuplicateFinderWPF
