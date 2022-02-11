@@ -7,11 +7,11 @@
 * Action: 
 * Expected result:
 
-1. TestCase
+2. TestCase
 * Action: 
 * Expected result:
 
-1. TestCase
+3. TestCase
 * Action: 
 * Expected result:
 
