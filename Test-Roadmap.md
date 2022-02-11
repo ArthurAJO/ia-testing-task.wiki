@@ -4,7 +4,7 @@
 
 ### CollectEqualNameAndSize
 1. Action: 
-1.1 Expected result:
+1. Expected result:
 
 DuplicateFinderWPF
 DuplicateFinder.Console
