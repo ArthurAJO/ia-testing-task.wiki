@@ -6,9 +6,9 @@ DuplicateFinder is a Windows Presentation Foundation software capable to verify 
 
 The software consists of an interface with a field to provide the path of the directory to be analyzed and assert about the contained files. 
 After fill the path, it is necessary to press the button "Launch" to run the application and receive information about the files' analysis, which are:
-* Verify if there are files duplicated by name;
-* 
-* 
+* Verify if there are files duplicated by size;
+* Verify if there are files duplicated by size and name;
+* Verify if there are files duplicated by MD5.
 
 ## Architecture
 
