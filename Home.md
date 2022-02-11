@@ -34,7 +34,9 @@ This task should follow some specific requirements:
 
 ## Test Assertiveness
 
-### Test Roadmap
+To implement the tests properly based on TDD principles, it would be necessary to map all the functions/methods created in the codebase to manipulate and manage the classes in the application. These tests, in the case of DuplicateFinder could be related to the logic based on Unit Tests, to the UI (user Interface) based on UI Tests and to the integration of all the different classes implemented, based on the Integration Tests.
+
+However, in order to test and implement the new feature in the context of this selection process, the Unit Tests could be the main focus, being then chosen for the purpose. To facilitate the process, the [Test Roadmap](https://github.com/ArthurAJO/ia-testing-task/wiki/Test-Roadmap) was creates as another GitHub Wiki page.
 
 1)	Analyze the software to be extended. Based on your findings provide some documentation with relevant details about its current tech stack, functionalities, architecture, and other aspects important to a correct TDD approach.
 
