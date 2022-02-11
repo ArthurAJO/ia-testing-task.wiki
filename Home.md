@@ -20,15 +20,15 @@ After fill the path, it is necessary to press the button "Launch" to run the app
 
 ### DuplicateFinder.Tests
 
-## Test Assertiveness
-
-# New features
+## New features
 
 To improve the software activities, it is required to implement a new feature: **rename any duplicate file found**.
 This task should follow some specific requirements:
 * Just the file names should be changed, not their current directory;
 * Assert to not overwrite any other files in the directory that may already have the new name that we’re trying to set;
 * Some files are going to be blacklisted, files required to not change their names anyway (their name are in the file “files blacklist.txt”).
+
+## Test Assertiveness
 
 ### Test Roadmap
 
