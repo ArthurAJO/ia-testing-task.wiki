@@ -2,7 +2,7 @@
 
 ## DuplicateFinder.Logic
 
-
+### FindFilesAndSubDirectories
 1. TestCase
 * Action: 
 * Expected result:
@@ -27,7 +27,6 @@
 * Action: 
 * Expected result:
 
-### FindFilesAndSubDirectories
 
 ### DeepDirectorySearch
 ### CollectEqualNameAndSize
