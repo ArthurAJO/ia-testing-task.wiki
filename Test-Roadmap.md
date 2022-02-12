@@ -2,7 +2,7 @@
 
 ## DuplicateFinder.Logic
 
-### CollectEqualNameAndSize
+
 1. TestCase
 * Action: 
 * Expected result:
@@ -15,16 +15,31 @@
 * Action: 
 * Expected result:
 
-1. TestCase
+4. TestCase
 * Action: 
 * Expected result:
 
-1. TestCase
+5. TestCase
 * Action: 
 * Expected result:
 
-1. TestCase
+6. TestCase
 * Action: 
 * Expected result:
+
+### FindFilesAndSubDirectories
+
+### DeepDirectorySearch
+### CollectEqualNameAndSize
+### CollectEqualSize
+
+### CollectCandidates(rootPath)
+### CollectCandidates(rootPath,compareMode)
+
+### CollectEqualNameAndSize
+
+### CheckCandidates
+
+
 DuplicateFinderWPF
 DuplicateFinder.Console
