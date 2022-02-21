@@ -77,4 +77,6 @@ It would be necessary to check this condition of operation with the Isar team (i
 This is a common step that appears during the test coverage growth on TDD process, that could be the opportunity to change the codebase and make it more aligned with the real use of the software on the Operational System of Isar Aeroespace.
 
 
-## DuplicateFinder New Feature
+***
+
+## DuplicateFinder: New Feature
