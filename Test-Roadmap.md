@@ -75,3 +75,6 @@ The _CollectEqualNameAndSize_ and _CheckCandidates_ modes were created in a spec
 It would be necessary to check this condition of operation with the Isar team (in a real situation of refactoring and testing by TDD). Although, at a first glance, the code is responding correctly to the expectations, as mentioned on the Word guide sent to the selective process' participants. Then, to test the condition of duplicates by size and name, a small refactoring was made to catch duplicated files in different child directories with the same file, what could validate the code properly. The refactoring was pointed in one specific commit to be easily found, understood and approved or denied.
 
 This is a common step that appears during the test coverage growth on TDD process, that could be the opportunity to change the codebase and make it more aligned with the real use of the software on the Operational System of Isar Aeroespace.
+
+
+## DuplicateFinder New Feature
