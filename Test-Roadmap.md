@@ -15,13 +15,13 @@
 
 3. TestCase
 * Name: collectCandidatesInSizeMode_SHOULD_assertOne_WHEN_directoryHasOneDuplicatedBySize
-* Action: 
-* Expected result:
+* Action: Try to collect duplicated items by size in a directory with one duplicated by size file.
+* Expected result: Assert one duplicated file by size.
 
 4. TestCase
 * Name: collectCandidatesInSizeMode_SHOULD_assertMoreThanOne_WHEN_directoryHasMoreThanOneDuplicatedBySize
-* Action: 
-* Expected result:
+* Action: Try to collect duplicated items by size in a directory with more than one duplicated file by size.
+* Expected result: Assert more the amount oh the duplicated file by size provided for the test.
 
 ### CollectEqualNameAndSize
 
@@ -37,13 +37,13 @@
 
 3. TestCase
 * Name: collectCandidatesInSizeAndNameMode_SHOULD_assertOne_WHEN_directoryHasOneDuplicatedBySizeAndName
-* Action: 
-* Expected result:
+* Action: Try to collect duplicated items by size and name in a directory with one duplicated file by size and name.
+* Expected result: Assert one duplicated file by size and name.
 
 4. TestCase
 * Name: collectCandidatesInSizeAndNameMode_SHOULD_assertMoreThanOne_WHEN_directoryHasMoreThanOneDuplicatedBySizeAndName
-* Action: 
-* Expected result:
+* Action: Try to collect duplicated items by size and name in a directory with more than one duplicated file by size and name.
+* Expected result: Assert more the amount oh the duplicated file by size and name provided for the test.
 
 ### CheckCandidates
 1. TestCase
@@ -58,13 +58,13 @@
 
 3. TestCase
 * Name: checkCandidates_SHOULD_assertOne_WHEN_directoryHasOneDuplicatedByHash
-* Action: 
-* Expected result:
+* Action: Try to collect duplicated items by hash in a directory with one duplicated file by hash.
+* Expected result: Assert one duplicated file by hash.
 
 4. TestCase
 * Name: checkCandidates_SHOULD_assertMoreThanOne_WHEN_directoryHasMoreThanOneDuplicatedBySizeAndName
-* Action: 
-* Expected result:
+* Action: Try to collect duplicated items by hash in a directory with more than one duplicated file by hash.
+* Expected result: Assert more the amount oh the duplicated file by hash provided for the test.
 
 
 ***
