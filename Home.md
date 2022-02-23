@@ -16,13 +16,19 @@ The architecture is divided in the projects levels named Console, Logic, WPF and
 
 ### DuplicateFinder.Console
 
-
+Includes the methods and classes related to the console view of the application.
 
 ### DuplicateFinder.Logic
 
+Includes the logic methods of the application, interfaces and classes to follow the rules of behavior of the app.
+
 ### DuplicateFinderWPF
 
-### #NEW DuplicateFinder.Test
+Integrates and includes the logic and console methods, in order to launch the application properly.
+
+### [New] DuplicateFinder.Test
+
+Directory in which all the tests, the ones to test the legacy logic and the new ones to test the new feature of rename duplicated files, are implemented, following the test roadmap and the note considerations included in the page [Test Roadmap](https://github.com/ArthurAJO/ia-testing-task/wiki/Test-Roadmap).
 
 ## New features
 
