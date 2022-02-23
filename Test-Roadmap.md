@@ -80,3 +80,43 @@ This is a common step that appears during the test coverage growth on TDD proces
 ***
 
 ## DuplicateFinder: New Feature
+
+1. TestCase
+* Name: RenameDuplicatedFiles_SHOULD_returnDuplicateType_WHEN_deliverAReturn
+* Action: Verify if the RenameDuplicatedFiles' type of return is congruent with the application.
+* Expected result: Assert if the result is assignable from the type.
+
+2. TestCase
+* Name: RenameDuplicatedFiles_SHOULD_returnEmpty_WHEN_duplicatedItemsAreEmpty
+* Action: RenameDuplicatedFiles tries to rename the duplicated items in a directory with no duplicated files.
+* Expected result: Assert empty result.
+
+3. TestCase
+* Name: RenameDuplicatedFiles_SHOULD_renameAllTheInputFiles_WHEN_duplicatedItemsAreNotEmpty
+* Action: RenameDuplicatedFiles tries to rename the duplicated items in a directory with duplicated files.
+* Expected result: Assert the number of duplicated file equal the number of renamed files.
+
+4. TestCase
+* Name: RenameDuplicatedFiles_SHOULD_renameFiles_WHEN_renamedFileNameAlreadyExist
+* Action: RenameDuplicatedFiles tries to rename the duplicated items in a directory in which the name tried to set already exist.
+* Expected result: Assert renamed names, without overwrite already existed files, as expected.
+
+5. TestCase
+* Name: RenameDuplicatedFilesWithBlacklistCheck_SHOULD_notRenameFiles_WHEN_pathIsBlacklisted
+* Action: RenameDuplicatedFilesWithBlacklistCheck tries to rename the duplicated items in a blacklisted path.
+* Expected result: Assert empty result.
+
+6. TestCase
+* Name: RenameDuplicatedFilesWithBlacklistCheck_SHOULD_renameFiles_WHEN_pathIsNotBlacklisted
+* Action: RenameDuplicatedFilesWithBlacklistCheck tries to rename the duplicated items in a not blacklisted path.
+* Expected result: Assert not empty result.
+
+7. TestCase
+* Name: RenameDuplicatedFilesWithBlacklistCheck_SHOULD_renameAllTheInputFiles_WHEN_deliverAReturn
+* Action: RenameDuplicatedFilesWithBlacklistCheck tries to rename the duplicated items in a directory with duplicated files.
+* Expected result: Assert the number of duplicated file equal the number of renamed files.
+
+8. TestCase
+* Name: RenameDuplicatedFilesWithBlacklistCheck_SHOULD_renameFiles_WHEN_renamedFileNameAlreadyExist
+* Action: RenameDuplicatedFilesWithBlacklistCheck tries to rename the duplicated items in a directory in which the name tried to set already exist.
+* Expected result: Assert renamed names, without overwrite already existed files, as expected.
