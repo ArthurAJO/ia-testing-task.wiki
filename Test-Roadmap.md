@@ -120,3 +120,9 @@ This is a common step that appears during the test coverage growth on TDD proces
 * Name: RenameDuplicatedFilesWithBlacklistCheck_SHOULD_renameFiles_WHEN_renamedFileNameAlreadyExist
 * Action: RenameDuplicatedFilesWithBlacklistCheck tries to rename the duplicated items in a directory in which the name tried to set already exist.
 * Expected result: Assert renamed names, without overwrite already existed files, as expected.
+
+*** 
+### Note: 
+The Integration test in the application returned an exception: "System.UnauthorizedAccessException: 'Access to the path is denied.'".
+A possible resolution would be added in the manifest of the app, the administrator authorization.
+Although this error appears during the integration test, the unit tests are working properly, what should be discussed to understand the best decision to solve the issue.
