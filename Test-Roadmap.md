@@ -79,7 +79,7 @@ This is a common step that appears during the test coverage growth on TDD proces
 
 ***
 
-## DuplicateFinder: New Feature
+## DuplicateFinder: [New Feature] Rename Duplicated Items
 
 1. TestCase
 * Name: RenameDuplicatedFiles_SHOULD_returnDuplicateType_WHEN_deliverAReturn
